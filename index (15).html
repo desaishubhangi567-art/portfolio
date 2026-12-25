@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shubhangi | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#17214a;--soft:#4d5678;--butter:#fdf8e9;--line:#d9dcea;--link:#2b47c9;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#10162f;--ink:#f3f1e6;--soft:#b9bfda;--butter:#1b2344;--line:#323b63;--link:#a9b9ff;color-scheme:dark}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:1.05rem/1.65 'Bricolage Grotesque',system-ui,sans-serif}
+a{color:var(--link)}
+a:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+nav,section,footer{max-width:62rem;margin:auto;padding:1.25rem}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+nav div{display:flex;gap:1.25rem}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:2.5rem;align-items:center;padding-block:3rem}
+h1{font-size:clamp(3rem,9vw,6rem);line-height:1;letter-spacing:-.03em;margin-bottom:1rem}
+.hero p{font-size:1.25rem;color:var(--soft);max-width:30rem}
+.hero img{width:100%;max-width:22rem;justify-self:end;aspect-ratio:3/4;object-fit:cover;border-radius:12rem 12rem 8px 8px;background:var(--butter)}
+.btn{display:inline-block;margin-top:1.75rem;background:var(--ink);color:var(--bg);padding:.75rem 1.4rem;border-radius:6px;text-decoration:none}
+section{display:grid;grid-template-columns:12rem 1fr;gap:1.5rem;border-top:1px solid var(--line);padding-block:2.5rem}
+h2{font-size:1.5rem;line-height:1.2}
+h3{font-size:1.15rem}
+article+article{margin-top:1.5rem}
+ul{list-style:none;display:flex;flex-wrap:wrap;gap:.6rem}
+li{background:var(--butter);padding:.35rem .9rem;border-radius:6px}
+footer{color:var(--soft);border-top:1px solid var(--line)}
+@media(max-width:700px){.hero,section{grid-template-columns:1fr}.hero img{justify-self:center;grid-row:1}}
+</style>
+</head>
+<body>
+<nav>
+  <strong>Shubhangi</strong>
+  <div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+</nav>
+
+<main>
+<section class="hero" style="border:0">
+  <div>
+    <h1>Hi, I’m Shubhangi</h1>
+    <!-- EDIT: your role -->
+    <p>[Your role, e.g. Computer Science student] based in [your city].</p>
+    <a class="btn" href="#projects">See my projects</a>
+  </div>
+  <img src="assets/profile.jpg" alt="Portrait of Shubhangi">
+</section>
+
+<section id="about">
+  <h2>About me</h2>
+  <p>[Write two or three sentences: what you study or do, what interests you, and what you are looking for.]</p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <ul><li>[Skill 1]</li><li>[Skill 2]</li><li>[Skill 3]</li><li>[Skill 4]</li></ul>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div>
+    <article><h3>[Project name]</h3><p>[What it does and what you used.] <a href="https://github.com/your-username">View code</a></p></article>
+    <article><h3>[Project name]</h3><p>[What it does and what you used.] <a href="https://github.com/your-username">View code</a></p></article>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: <a href="mailto:you@example.com">you@example.com</a><br>
+  <a href="https://github.com/your-username">GitHub</a><br>
+  <a href="https://linkedin.com/in/your-username">LinkedIn</a></p>
+</section>
+</main>
+
+<footer>© 2026 Shubhangi</footer>
+</body>
+</html>
